@@ -4,9 +4,9 @@
 Windows Server • Linux • VMware vSphere/vCenter • FortiGate • Veeam • Microsoft Azure (AZ-104 in progress)  
 Cairo, Egypt | Open to Hybrid / On-site & GCC Relocation
 
-[Live Resume](https://www.google.com/search?q=https%3A%2F%2Fmusstaphaa.github.io%2FResume%2F)
-[LinkedIn](https://www.google.com/search?q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fmostafa-muhamed)
-[](mailto:Musstafa.Muhammed@gmail.com)
+[Live Resume](https://github.com/Musstaphaa)
+[LinkedIn](https://www.linkedin.com/in/mostafa-muhamed/)
+[Mail](mailto:Musstafa.Muhammed@gmail.com)
 
 ---
 
