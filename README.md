@@ -1,132 +1,54 @@
-# Hi, I'm Mostafa Mohamed Ahmed 👋
+# Mostafa Mohamed Ahmed
 
-**DevOps Engineer** · Cairo, Egypt · 5+ years infrastructure experience
+**IT Infrastructure & Systems Administrator**  
+Windows Server • Linux • VMware vSphere/vCenter • FortiGate • Veeam • Microsoft Azure (AZ-104 in progress)  
+Cairo, Egypt | Open to Hybrid / On-site & GCC Relocation
 
-> *"I spent 5 years keeping systems running. Now I build the pipelines that make manual work obsolete."*
-
-![DevOps Engineer](https://img.shields.io/badge/Role-DevOps%20Engineer-1A5276?style=flat-square)
-![Cairo Egypt](https://img.shields.io/badge/Location-Cairo%2C%20Egypt-0969da?style=flat-square)
-![Open to Work](https://img.shields.io/badge/Status-Open%20to%20Work-238636?style=flat-square)
-![Remote Friendly](https://img.shields.io/badge/Remote-Friendly-8957e5?style=flat-square)
-
----
-
-## 🧑‍💻 About me
-
-- 🏢 **5+ years** as a Windows + Linux Systems Administrator at enterprise level
-- ⚙️ Production experience with **VMware vCenter, Veeam DR, Sophos Firewall, Active Directory**
-- ✅ Completed a **structured 6-month DevOps roadmap** — every skill built into a real project
-- 🏗️ Built a **complete end-to-end CI/CD pipeline** deploying a Python app to **AWS EKS** using Jenkins, Terraform, Docker, Prometheus and Grafana
-- 🔧 Solved real production problems: Docker-out-of-Docker, Kubernetes resource constraints, IAM cross-service auth
-- 📍 Cairo, Egypt — open to local and remote roles
+[Live Resume](https://www.google.com/search?q=https%3A%2F%2Fmusstaphaa.github.io%2FResume%2F)
+[LinkedIn](https://www.google.com/search?q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fmostafa-muhamed)
+[](mailto:Musstafa.Muhammed@gmail.com)
 
 ---
 
-## 🛠️ Tech stack
+## About Me
 
-**Cloud & Infrastructure as Code**
+IT Infrastructure & Systems Administrator with **5+ years** of hands-on experience managing a production environment of **6 physical servers** hosting **~40 VMs** for **600+ users** across HQ and **50 nationwide branches**.
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![AWS EKS](https://img.shields.io/badge/AWS_EKS-FF9900?style=flat-square&logo=amazon-eks&logoColor=white)
-
-**Containers & Orchestration**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
-
-**CI/CD & Automation**
-
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Monitoring & Observability**
-
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-
-**OS, Scripting & Networking**
-
-![Linux](https://img.shields.io/badge/Linux-RHEL%20|%20Ubuntu%20|%20CentOS-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-
-**Virtualisation, Security & DR**
-
-![VMware](https://img.shields.io/badge/VMware_vCenter-607078?style=flat-square&logo=vmware&logoColor=white)
-![Veeam](https://img.shields.io/badge/Veeam-00B336?style=flat-square&logoColor=white)
-![Sophos](https://img.shields.io/badge/Sophos_Firewall-0077CC?style=flat-square&logoColor=white)
+- **Core Focus:** Windows Server & Active Directory administration, Linux operations, VMware vSphere/vCenter virtualization, Veeam disaster recovery (including restoring a production ERP SQL Server VM within 2 hours of downtime), and multi-site firewall/VPN security.
+- **Current Transition:** Expanding into **Hybrid & Cloud Infrastructure**, actively finalizing **Microsoft Certified: Azure Administrator Associate (AZ-104)** and building hands-on Azure, IaC, and automation labs.
 
 ---
 
-## 🏗️ Featured project
+## Core Technical Stack
 
-### 🍌 [Nano-Banana — End-to-End DevOps Pipeline](https://github.com/Musstaphaa/DevOps-journey)
-
-> Python Flask app → Docker → Jenkins CI/CD → AWS EKS → Prometheus + Grafana
-
-| Phase | What was built |
-|-------|---------------|
-| 🐳 Phase 1 | Dockerised Flask + PostgreSQL with Docker Compose — local stack running in one command |
-| ☁️ Phase 2 | Terraform provisions full AWS VPC + EKS cluster automatically |
-| 🚀 Phase 3 | App deployed to EKS — live on public AWS ELB URL, DB credentials secured |
-| ⚙️ Phase 4 | Jenkins declarative pipeline — git push triggers full build, scan, push, deploy |
-| 📊 Phase 5 | Prometheus + Grafana via Helm — real-time cluster monitoring on EKS |
-
-**Real problems solved:** Docker-out-of-Docker socket permissions · t3.micro ENI/RAM constraints · IAM role auth between Jenkins and EKS
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Systems & Virtualization** | Windows Server (2008–2019), Active Directory, GPO, DNS, DHCP, WSUS, SCCM, Linux (Ubuntu, CentOS, Bash), VMware ESXi 8, vCenter 8, vMotion, KVM, HPE ProLiant, Hardware RAID 6 |
+| **Backup, Storage & Security** | Veeam Backup & Replication, QNAP SAN/NAS, DR Planning & Restore Testing, FortiGate & Sophos Firewalls, SSL/IPsec VPN, Aruba Managed Switches, Ubiquiti NanoStation M5, VLANs, Kaspersky Endpoint Security, RBAC |
+| **Cloud & Automation** | Microsoft Azure (AZ-104 in progress), AWS, Docker, Terraform, Ansible, Git/GitHub, GitHub Actions, Jenkins, Prometheus, Grafana |
+| **Enterprise Services & APIs** | Odoo 19 Enterprise, Meta Graph API, Webhooks, Grandstream VoIP, Nginx, Apache |
 
 ---
 
-## 📁 Other projects
+## Featured Infrastructure & Cloud Work
 
-| Project | Stack | Description |
-|---------|-------|-------------|
-| [Linux & Bash Automation](https://github.com/Musstaphaa/DevOps-journey/tree/main/01-Linux-Bash-Scripting) | Shell · Bash · Cron | Log parser — counts errors, generates reports, cron scheduled |
-| [Docker Multi-tier App](https://github.com/Musstaphaa/DevOps-journey/tree/main/02-Docker-Containers) | Docker · Compose · Nginx · PostgreSQL | 3-tier containerised app with health checks and named networks |
-| [AWS + Terraform IaC](https://github.com/Musstaphaa/DevOps-journey/tree/main/03-AWS-Terraform-Basics) | Terraform · AWS · HCL | VPC, EC2, S3 provisioned with code — remote state in S3 + DynamoDB |
-| [Jenkins CI/CD](https://github.com/Musstaphaa/DevOps-journey/tree/main/04-CI-CD-Jenkins) | Jenkins · Docker · Groovy | Declarative pipeline: test → build → push to DockerHub |
+### Production Infrastructure Case Studies *(Sanitized Architecture & Runbooks)*
+- **Bare-Metal Virtualization, vCenter 8 & Backup Deployment:** Provisioned an HPE ProLiant host from bare metal with RAID 6 and ESXi 8, centralized 5 ESXi hosts (~30 VMs) under vCenter Server 8 with vMotion workload rebalancing, and configured automated Veeam backups to a dedicated QNAP NAS repository.
+- **FortiGate Remote-Access VPN & Policy Hardening:** Configured client-to-site SSL/IPsec VPN with granular least-privilege firewall policies per user group to specific VMs and ports, and reorganized address objects and rule bases to reduce misconfiguration risk.
+- **Point-to-Point Wireless Link & VLAN Segmentation:** Installed and aligned a 350 m Ubiquiti NanoStation M5 wireless bridge between two buildings and segmented management, data, and voice traffic across Aruba managed switches.
+- **Meta Graph API & Odoo 19 Enterprise Integration:** Built a real-time, event-driven bi-directional webhook integration syncing 4 Facebook and 3 Instagram business channels with RBAC least-privilege access controls.
 
----
-
-## ✅ Roadmap — completed
-
-```
-Phase 1   Linux · Git · Bash · Python · Networking          ✅ Complete
-Phase 2   Docker · Compose · Container security             ✅ Complete
-Phase 3   AWS · Terraform · IaC                             ✅ Complete
-Phase 4   CI/CD · Jenkins · GitHub Actions                  ✅ Complete
-Phase 5   Kubernetes · Helm · Ansible                       ✅ Complete
-Phase 6   Prometheus · Grafana · Grand Pipeline Project     ✅ Complete
-```
-
-**6 months. Every skill built into a real deployed project. Zero tutorial repos.**
+### Cloud & Automation Repositories
+- **[DevOps-journey](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FMusstaphaa%2FDevOps-journey):** Cloud Infrastructure & CI/CD Automation Lab covering AWS VPC/EKS provisioning with Terraform, Dockerized Python Flask deployment, Jenkins & GitHub Actions workflows, and Prometheus/Grafana observability.
+- **[Resume](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FMusstaphaa%2FResume):** Source repository for my live HTML CV hosted on [GitHub Pages](https://www.google.com/search?q=https%3A%2F%2Fmusstaphaa.github.io%2FResume%2F).
+- **Azure Hybrid Infrastructure Labs *(In Progress — AZ-104 Track)*:** Upcoming hands-on labs covering Entra ID & Azure Policy governance, Storage lifecycle & security, Bicep/ARM compute deployments, and Hub-and-Spoke VNet / Azure Backup architecture.
 
 ---
 
-## 🏅 Certifications
+## Certifications & Training
 
-| Certification | Issuer | Status |
-|--------------|--------|--------|
-| AWS Cloud Practitioner | Amazon Web Services | 🔄 In progress |
-| Network Administration | Cisco | Self-study |
-| Google IT Support | Coursera | ✅ |
-| System Administration | Microsoft | Applied |
-| Security+ | CompTIA |  CompTIA Security+ |
-| Cisco Endpoint Security | Cisco | ✅ |
-
----
-
-## 📬 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mostafa-muhamed)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:musstafa.muhammed@gmail.com)
-[![Location](https://img.shields.io/badge/Cairo-Egypt-1A5276?style=flat-square)](https://github.com/Musstaphaa)
-
----
-
-*Available for DevOps Engineer and Cloud Engineer roles in Egypt or remotely.*
+- **Microsoft Certified: Azure Administrator Associate (AZ-104)** — *Exam Preparation*
+- **Google IT Support Professional Certificate**
+- **Cisco Networking & Cybersecurity Training** (CCNA 200-301 & Security Fundamentals)
+- **McKinsey Forward Program** — Communicating for Impact & Problem Solving
+- **Self-Study Curriculum:** Windows Server Administration (MCSA-aligned), Sophos Firewall Administration, CompTIA Security+
