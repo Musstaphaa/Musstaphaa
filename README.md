@@ -39,9 +39,9 @@ IT Infrastructure & Systems Administrator with **5+ years** of hands-on experien
 - **Meta Graph API & Odoo 19 Enterprise Integration:** Built a real-time, event-driven bi-directional webhook integration syncing 4 Facebook and 3 Instagram business channels with RBAC least-privilege access controls.
 
 ### Cloud & Automation Repositories
+- **[Azure Infrastructure Portfolio](https://github.com/Musstaphaa/azure-infrastructure-portfolio) *(In Progress)*:** Hands-on Azure projects documented with steps, verification and cleanup. Done: Bicep storage account deployment. Planned: hardened storage and networking with Bicep, Azure Backup compared with Veeam, governance (RBAC/Policy), and monitoring.
 - **[DevOps-journey](https://github.com/Musstaphaa/DevOps-journey):** Cloud Infrastructure & CI/CD Automation Lab covering AWS VPC/EKS provisioning with Terraform, Dockerized Python Flask deployment, Jenkins & GitHub Actions workflows, and Prometheus/Grafana observability.
 - **[Resume](https://github.com/Musstaphaa/Resume):** Source repository for my live HTML CV hosted on [GitHub Pages](https://musstaphaa.github.io/Resume/).
-- **[Azure-AZ104-Labs](https://github.com/Musstaphaa/Azure-AZ104-Labs) *(In Progress)*:** Hands-on Azure labs, starting with Bicep deployments (Lab 01: storage account). Next: storage security and lifecycle, App Service, and Azure Backup compared with Veeam.
 
 ---
 
